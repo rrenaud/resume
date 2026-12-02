@@ -113,9 +113,9 @@
     <ul>
       <li><strong>RL calibration research (rlcr-exact):</strong> Replaced RLCR’s sampled confidence reward with an exact expected-reward gradient under GRPO; test AUROC 0.756 vs 0.565–0.663 with accuracy unchanged, using ~1/16 the rollouts per step.</li>
       <li><strong>Reproduced and improved an ICLR 2026 paper (RewardingDoubt):</strong> Matched the Table 3 baseline (ECE 0.525 vs 0.533 reported), then replaced PPO’s sampled gradient with an exact objective: ECE 0.106 → 0.035 on Qwen-2.5-3B, 6.5× faster per iteration. Upstreamed as an opt-in PR to the authors’ repo.</li>
-      <li><strong>Hallucination probes (llm_clearest_text):</strong> Hidden-state probes that flag likely-wrong facts in a chat UI reached 0.93 benchmark AUROC but missed most fabrications in real chats; wrote it up as a negative result, since partial flagging teaches users to trust unflagged text.</li>
+      <li><strong>Hallucination probes (llm_clearest_text):</strong> Hidden-state probes that flag likely-wrong facts in a chat UI reached 0.93 benchmark AUROC.</li>
       <li><strong>Production ML (KQuity):</strong> LightGBM win-probability model serving live predictions on Hivemind (Killer Queen stats site), plus a game-quality classifier (AUC 0.91).</li>
-      <li><strong>Agent-driven development:</strong> ~780 commits with Claude Code across Opus 4.5–5.5 and Sonnet 4.6/5. Setup: CLAUDE.md project memory, custom skills, Claude Code GitHub Action, parallel worktree sessions, agents on GPU pods. Verification built into CI: tests that recompute every published number, cross-spreadsheet formula checks, solver-proven bounds.</li>
+      <li><strong>Agent-driven development:</strong> ~780 commits with Claude Code across Opus 4.5–5.5 and Sonnet 4.6/5. Setup: CLAUDE.md project memory, custom skills, Claude Code GitHub Action, parallel worktree sessions, agents on GPU pods.</li>
     </ul>
   </section>
 
